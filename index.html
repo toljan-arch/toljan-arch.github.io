@@ -89,7 +89,6 @@
     <input type="text" name="Företag" placeholder="Företag (valfritt)">
     <textarea name="Meddelande" rows="4" placeholder="Berätta kort: vem är ni och vilken film vill ni ha? *" required></textarea>
     <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-    <input type="hidden" name="_next" value="https://toljan-arch.github.io/tack.html">
     <button class="btn" type="submit">Skicka →</button>
   </form>
 </div>
@@ -98,5 +97,26 @@
   Local Cinema Lab · AI-powered video production studio · Sweden<br>
   All films are generated with AI. No filming took place.
 </footer>
+<script>
+(function () {
+  var f = document.querySelector('form.cform');
+  if (!f) return;
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var btn = f.querySelector('button[type=submit]');
+    if (btn) { btn.disabled = true; btn.textContent = 'Skickar…'; }
+    fetch(f.action, {
+      method: 'POST',
+      body: new FormData(f),
+      headers: { Accept: 'application/json' }
+    }).then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (d && d.ok) { window.location.href = 'tack.html'; }
+        else { throw new Error('fail'); }
+      })
+      .catch(function () { f.submit(); });
+  });
+})();
+</script>
 </body>
 </html>
