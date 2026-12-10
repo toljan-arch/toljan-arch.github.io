@@ -33,6 +33,11 @@
   .cta { text-align:center; padding:72px 0 96px; }
   .btn { display:inline-block; margin-top:20px; padding:14px 36px; border:1px solid var(--acc); color:var(--acc); text-decoration:none; letter-spacing:.15em; text-transform:uppercase; font-size:13px; font-family:Arial,sans-serif; }
   .btn:hover { background:var(--acc); color:#0d0d10; }
+  .cform { max-width:520px; margin:44px auto 0; text-align:left; }
+  .cform-or { text-align:center; color:var(--mut); font-family:Arial,sans-serif; font-size:12px; letter-spacing:.2em; text-transform:uppercase; margin-bottom:18px; }
+  .cform input, .cform textarea { width:100%; margin-bottom:12px; padding:12px 14px; background:#16151a; border:1px solid #26242a; border-radius:6px; color:var(--fg); font-family:Georgia,'Times New Roman',serif; font-size:15px; }
+  .cform input:focus, .cform textarea:focus { outline:none; border-color:var(--acc); }
+  .cform button { width:100%; cursor:pointer; background:none; }
   footer { padding:32px 0; text-align:center; color:var(--mut); font-size:13px; font-family:Arial,sans-serif; }
 </style>
 </head>
@@ -76,7 +81,17 @@
 <div class="cta wrap" id="contact">
   <div class="kicker">De 3 första företagen får en demo gratis</div>
   <h2>Redo att se ditt varumärke i film?</h2>
-  <a class="btn" href="https://www.instagram.com/localcinemalab/">Skriv till oss →</a>
+  <a class="btn" href="https://www.instagram.com/localcinemalab/">Skriv till oss på Instagram →</a>
+  <form class="cform" action="https://formspree.io/f/mdezendr" method="POST">
+    <div class="cform-or">— eller skriv här —</div>
+    <input type="text" name="Namn" placeholder="Ditt namn *" required>
+    <input type="email" name="E-post" placeholder="Din e-post *" required>
+    <input type="text" name="Företag" placeholder="Företag (valfritt)">
+    <textarea name="Meddelande" rows="4" placeholder="Berätta kort: vem är ni och vilken film vill ni ha? *" required></textarea>
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+    <input type="hidden" name="_next" value="https://toljan-arch.github.io/tack.html">
+    <button class="btn" type="submit">Skicka →</button>
+  </form>
 </div>
 
 <footer class="wrap">
