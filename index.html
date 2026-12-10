@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local Cinema Lab — AI-powered video production studio</title>
+<meta name="description" content="Cinematic promo reels, restaurant spots, boat listing videos and e-commerce product videos. Made in Sweden, 4K delivery.">
+<style>
+  :root { --bg:#0d0d10; --fg:#f2f0eb; --mut:#9a958c; --acc:#d8b26a; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--fg); font-family:Georgia,'Times New Roman',serif; line-height:1.6; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 24px; }
+  header { padding:96px 0 64px; text-align:center; border-bottom:1px solid #26242a; }
+  .kicker { letter-spacing:.35em; text-transform:uppercase; font-size:12px; color:var(--mut); font-family:Arial,sans-serif; }
+  h1 { font-size:44px; font-weight:normal; margin:18px 0 10px; }
+  h1 em { color:var(--acc); font-style:normal; }
+  .sub { color:var(--mut); font-size:18px; max-width:560px; margin:0 auto; }
+  section { padding:64px 0; border-bottom:1px solid #26242a; }
+  h2 { font-size:26px; font-weight:normal; margin-bottom:8px; }
+  .lead { color:var(--mut); margin-bottom:32px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
+  .card { background:#16151a; border:1px solid #26242a; border-radius:8px; overflow:hidden; }
+  .ph { aspect-ratio:16/9; background:linear-gradient(135deg,#1c1b22,#232129); display:flex; align-items:center; justify-content:center; color:var(--mut); font-family:Arial,sans-serif; font-size:13px; letter-spacing:.1em; }
+  .card.v916 .ph { aspect-ratio:9/16; } .card.v11 .ph { aspect-ratio:1/1; }
+  video { width:100%; display:block; }
+  .card .txt { padding:16px 18px; }
+  .card h3 { font-size:17px; font-weight:normal; margin-bottom:6px; }
+  .card p { font-size:14px; color:var(--mut); }
+  .price { color:var(--acc); font-family:Arial,sans-serif; font-size:14px; margin-top:8px; }
+  ol.steps { margin:8px 0 0 20px; color:var(--mut); }
+  ol.steps li { margin-bottom:6px; }
+  .cta { text-align:center; padding:72px 0 96px; }
+  .btn { display:inline-block; margin-top:20px; padding:14px 36px; border:1px solid var(--acc); color:var(--acc); text-decoration:none; letter-spacing:.15em; text-transform:uppercase; font-size:13px; font-family:Arial,sans-serif; }
+  .btn:hover { background:var(--acc); color:#0d0d10; }
+  footer { padding:32px 0; text-align:center; color:var(--mut); font-size:13px; font-family:Arial,sans-serif; }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="kicker">Local Cinema Lab</div>
+  <h1>Vi filmar <em>upplevelsen</em></h1>
+  <p class="sub">Cinematic promo reels for restaurants, boat brokers and e-commerce.
+  Idea, image, sound and final edit — made in Sweden, 4K delivery.</p>
+</header>
+
+<section class="wrap" id="demos">
+  <h2>Demos</h2>
+  <p class="lead">Three shots, three worlds. Every frame generated and edited in-house.</p>
+  <div class="grid">
+    <div class="card">
+      <video src="demos/batliv_169.mp4" poster="demos/batliv_169.jpg" autoplay muted loop playsinline></video>
+      <div class="txt"><h3>Båtliv</h3><p>Listing films for marinas and boat brokers. Golden hour on Swedish water.</p><div class="price">från 4 900 kr</div></div>
+    </div>
+    <div class="card v916">
+      <video src="demos/smak_916.mp4" poster="demos/smak_916.jpg" autoplay muted loop playsinline></video>
+      <div class="txt"><h3>Smak</h3><p>Reels for restaurants and cafés. Food that moves like cinema.</p><div class="price">från 2 900 kr / reel</div></div>
+    </div>
+    <div class="card v11">
+      <video src="demos/produkt_11.mp4" poster="demos/produkt_11.jpg" autoplay muted loop playsinline></video>
+      <div class="txt"><h3>Produkt</h3><p>Studio product videos for e-commerce. No photoshoot needed.</p><div class="price">från 1 500 kr / video</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="how">
+  <h2>Så här jobbar vi</h2>
+  <p class="lead">From message to final film in days, not weeks.</p>
+  <ol class="steps">
+    <li>Du beskriver företaget och målet — vi föreslår idén och storyboard.</li>
+    <li>Vi genererar bild och rörelse lokalt, bygger ljud och klippning.</li>
+    <li>Du får masters i alle format (9:16, 1:1, 16:9) + 4K. Två gratis revideringar.</li>
+  </ol>
+</section>
+
+<div class="cta wrap" id="contact">
+  <div class="kicker">De 3 första företagen får en demo gratis</div>
+  <h2>Redo att se ditt varumärke i film?</h2>
+  <a class="btn" href="https://www.instagram.com/localcinemalab/">Skriv till oss →</a>
+</div>
+
+<footer class="wrap">
+  Local Cinema Lab · AI-powered video production studio · Sweden<br>
+  All films are generated with AI. No filming took place.
+</footer>
+</body>
+</html>
