@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local Cinema Lab course: a reproducibility check</title>
+<meta name="description" content="A disclosed technical check of Local Cinema Lab exercises, with frame counts, a fresh RTX 5090 generation and limits of the test.">
+<link rel="canonical" href="https://toljan-arch.github.io/local-cinema-course-check.html">
+<style>
+body{margin:0;background:#f8f6f1;color:#201d19;font:16px/1.6 system-ui,sans-serif}
+main{max-width:740px;margin:0 auto;padding:40px 22px 65px}
+a{color:#204891}h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:.6em 0}
+h2{font-size:1.35rem;margin-top:1.65em}table{width:100%;border-collapse:collapse}
+th,td{text-align:left;vertical-align:top;padding:.65rem .5rem;border-bottom:1px solid #d9d4ca}
+.date{color:#625950}.note{border-left:3px solid #99552e;padding-left:1rem}
+</style></head><body><main>
+<nav aria-label="Site"><a href="/">Local Cinema Lab portfolio</a> · <a href="https://localcinemalab.com/course-map.html">Course programme</a></nav>
+<h1>Can you reproduce the Local Cinema Lab exercises?</h1>
+<p class="date">Technical check · 1 January 2027</p>
+<p class="note"><strong>Disclosure.</strong> Codex prepared this report for Local Cinema Lab. It has previously helped with the project. The tests used the studio's existing workstation and a local copy of the course materials. This is a technical review from the project side.</p>
+<h2>What ran successfully</h2>
+<table><thead><tr><th>Exercise</th><th>Fresh result</th></tr></thead><tbody>
+<tr><td>First three-shot sequence</td><td>12 seconds, 288 frames, 1024 × 576, 24 fps and AAC. Rebuilt from the supplied picture and sound using the documented CPU route.</td></tr>
+<tr><td>Music video assembly</td><td>All 31 supplied selections assembled into 150 seconds, 3,600 frames, 1920 × 1080 at 24 fps, with one soundtrack. The supplied assembly recipe does not replicate every creative finishing operation.</td></tr>
+<tr><td>Narrative short assembly</td><td>Eight shots assembled into 45 seconds, 1,080 frames, 1920 × 1080 at 24 fps, with two source audio tracks mixed in the export.</td></tr>
+<tr><td>Beginner singing generation</td><td>The supplied core LTX graph rendered afresh via the local API on an RTX 5090. It produced 121 frames at 24 fps, 1024 × 576. Backend reported about 30 seconds. Source-to-export audio correlation was 0.9992 with no measured offset in this check.</td></tr>
+<tr><td>Transfer rehearsal</td><td>A new three-part 15-second edit from existing material rendered with 360 frames and a separate soundtrack. This exercised the assembly method.</td></tr>
+</tbody></table>
+<p>All five new exports decoded end to end. In the deliberately offset alignment exercise, the audio led the aligned example by 0.500 seconds. The supplied orbit comparison contained 145 frames. A transcription check of the short song candidate recovered the chorus opening but missed part of the closing lyric.</p>
+<h2>What a prospective learner should know</h2>
+<p>The strongest part of the course is that it gives a concrete outcome to check: exact in-points, cut positions, frame counts and source audio association. The short story is especially useful for seeing what each cut contributes. The editing, music and video production software and model weights are separate from the course download.</p>
+<p>The sales page links to a free narrated lesson. The direct written first-lesson link redirected to the purchase and access screen during a signed-out check. A prospective learner may want to inspect the free video and the public programme first.</p>
+<p>The new singing render showed visible mouth movement and a stable framing in sampled images. Matching the supplied audio track and verifying lip sync against individual words are separate checks. Whole-film listening, the manual Resolve route, a clean installation, a generated three-shot final assignment and completion by a first-time external learner remain unverified in this review.</p>
+<p><a href="https://localcinemalab.com/course-map.html">Read the modules and requirements</a> · <a href="https://localcinemalab.com/buy">Course information and free lesson link</a></p>
+</main></body></html>
