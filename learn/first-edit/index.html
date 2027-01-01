@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make your first 12-second edit · Local Cinema Lab</title>
+<meta name="description" content="A free DaVinci Resolve lesson with three practice clips, a soundbed and a verified example export.">
+<link rel="canonical" href="https://toljan-arch.github.io/learn/first-edit/">
+<style>
+body{margin:0;background:#f8f6f1;color:#201d19;font:16px/1.6 system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:38px 22px 65px}
+a{color:#204891}h1{font-size:clamp(2rem,5vw,3rem);line-height:1.08;margin:.65em 0}
+h2{font-size:1.35rem;margin-top:1.6em}.download{display:inline-block;background:#204891;color:#fff;padding:.65rem 1rem;border-radius:.3rem}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:.55rem;border-bottom:1px solid #d9d4ca}
+video{width:100%;display:block;background:#151515}.small{color:#574f46}ol li{margin:.4em 0}
+</style></head><body><main>
+<nav aria-label="Site"><a href="/">Local Cinema Lab</a> · <a href="/local-cinema-course-check.html">Course test</a></nav>
+<h1>Make your first 12-second edit</h1>
+<p>Build a three-shot sequence in DaVinci Resolve. You need a video editor and the four files below. The exercise requires no account or AI models.</p>
+<p><a class="download" href="first-edit-practice.zip" download>Download the practice files (ZIP)</a></p>
+<h2>Set up the timeline</h2>
+<p>Extract the ZIP and start a new Resolve project. Under Master Settings, set the timeline to <strong>1024 × 576, 24 fps</strong>. Create a timeline with a zero start timecode, one video track and one stereo audio track. Import the three clips and <code>coastal-soundbed.wav</code>.</p>
+<h2>Place the picture</h2>
+<table><thead><tr><th>Clip</th><th>Source IN</th><th>Timeline start</th><th>Duration</th></tr></thead><tbody>
+<tr><td>S01 · Location</td><td>00:00:00:06</td><td>0 s</td><td>4 s</td></tr>
+<tr><td>S02 · Character</td><td>00:00:00:06</td><td>4 s</td><td>4 s</td></tr>
+<tr><td>S03 · Object</td><td>00:00:00:06</td><td>8 s</td><td>4 s</td></tr>
+</tbody></table>
+<p>In Resolve's source viewer, press <kbd>I</kbd> at frame 6 and <kbd>O</kbd> at <code>00:00:04:05</code>. The OUT frame is inclusive, so the selection should show exactly four seconds. Put the selections on the timeline in order, without gaps or transitions.</p>
+<h2>Add sound and export</h2>
+<p>Start the soundbed at timeline zero and use its first 12 seconds. The supplied picture clips are silent. Export H.264 MP4 at 24 fps and 1024 × 576 with stereo AAC audio.</p>
+<ul><li>The cuts land at 4 and 8 seconds.</li><li>The export contains 288 picture frames.</li><li>The sound continues across both cuts. Check the last second in the exported file.</li></ul>
+<h2>Compare your result</h2>
+<video controls playsinline preload="metadata" src="example.mp4" aria-label="Verified twelve-second practice edit"></video>
+<p class="small">This example was rebuilt from the supplied inputs and decoded end to end.</p>
+<h2>Help us test the lesson</h2>
+<p>If this is your first attempt, note where you got stuck, what you expected and what actually happened. Whether you completed the edit is more useful than a rating. If you send feedback, tell us whether we may quote it and how to credit you.</p>
+<p><a href="https://www.instagram.com/localcinemalab/">Send feedback to Local Cinema Lab on Instagram</a> · <a href="https://localcinemalab.com/course-map.html">Explore the full programme</a></p>
+</main></body></html>

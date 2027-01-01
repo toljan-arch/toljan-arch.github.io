@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://toljan-arch.github.io/sitemap.xml
